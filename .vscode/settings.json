@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.s": "nasm",
+        "stdint.h": "c",
+        "stdio.h": "c",
+        "math.h": "c",
+        "corecrt_math.h": "c",
+        "cmath": "c",
+        "cstdlib": "c",
+        "stdbool.h": "c"
+    }
+}
